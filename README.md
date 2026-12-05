@@ -41,9 +41,10 @@ I care about clean architecture, developer experience and turning AI from a demo
 
 ![Windows Badge](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![GlazeWM](https://img.shields.io/badge/GlazeWM-%235277C3.svg?style=for-the-badge&logo=GlazeWM&logoColor=white) ![Yasb](https://img.shields.io/badge/Yasb-%23000.svg?style=for-the-badge&logo=yasb&logoColor=black)
 <!-- ![windows-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png) -->
-<div align="center">
-<img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d">
-</div>
+
+<p align="center">
+<img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d" /> 
+</p>
 
 ## Profiles
 [![itch.io](https://img.shields.io/badge/itch.io-FF66A5?style=for-the-badge&logo=itch.io&logoColor=white)](https://fabvarisco.itch.io/) 
@@ -54,12 +55,12 @@ I care about clean architecture, developer experience and turning AI from a demo
 
 <div align="right">
 <code>coding</code>
-<img src="./files/clawd_2.gif" width="15%" height="15%" align="left" alt="clwad gif left">
-<br>
-<img src="./files/clawd_2.gif" width="15%" height="15%" align="left" alt="clwad gif left">
+<img src="./files/clawd_2.gif" width="15%" height="15%" align="left" alt="clwad gif left"/>
+<br/>
+<img src="./files/clawd_2.gif" width="15%" height="15%" align="left" alt="clwad gif left"/>
 
-<img src="./files/clwad.gif" width="15%" height="15%" align="right" alt="clwad gif right">
-    <br>
+<img src="./files/clwad.gif" width="15%" height="15%" align="right" alt="clwad gif right"/>
+    <br/>
 <code>vibe</code>
-      <br>  <br>  <br>  <br> <br><br> 
+      <br/>  <br/>  <br/>  <br/> <br/><br/> 
 </div>
