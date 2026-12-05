@@ -13,20 +13,26 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 ## Game Development
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white) ![Phaser](https://img.shields.io/badge/Phaser-00B4CC?style=for-the-badge&logo=phaser&logoColor=white) ![GameMaker](https://img.shields.io/badge/GameMaker-000000?style=for-the-badge&logo=gamemaker&logoColor=white)
 
-## OS
 
-![NixOS Badge](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
-![Hyprland Badge](https://img.shields.io/badge/Hyprland-5277C3?style=for-the-badge&logo=hyprland&logoColor=white)
-![KDE Plasma Badge](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff&style=for-the-badge)
-![Linux Badge](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=for-the-badge)
-![ThinkPad Badge](https://img.shields.io/badge/ThinkPad-EE2624?logo=thinkpad&logoColor=fff&style=for-the-badge)
 
-<p align="center">
-    <img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d">
-</p>
+
+## Dotfiles
+
+
+![Fedora Badge](https://img.shields.io/badge/Fedora-5277C3?style=for-the-badge&logo=fedora&logoColor=white) ![Sway Badge](https://img.shields.io/badge/Sway-5277C3?style=for-the-badge&logo=sway&logoColor=white)
+
+![fedora-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png)
+
+
+<div align="center">
+<img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d">
+</div>
 
 ## Profiles
-[![itch.io](https://img.shields.io/badge/itch.io-FF66A5?style=for-the-badge&logo=itch.io&logoColor=white)](https://fabvarisco.itch.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabvarisco/)
+[![itch.io](https://img.shields.io/badge/itch.io-FF66A5?style=for-the-badge&logo=itch.io&logoColor=white)](https://fabvarisco.itch.io/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabvarisco/)
+
+
 
 
 <div align="right">
@@ -40,5 +46,3 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 <code>vibe</code>
       <br>  <br>  <br>  <br> <br><br> 
 </div>
-
-
