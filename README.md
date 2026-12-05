@@ -40,11 +40,7 @@ I care about clean architecture, developer experience and turning AI from a demo
 ### [Windows11 GlazeWM/Yasb](https://github.com/fabvarisco/my-dotfiles/tree/windows/glazewm-yasb)
 
 ![Windows Badge](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![GlazeWM](https://img.shields.io/badge/GlazeWM-%235277C3.svg?style=for-the-badge&logo=GlazeWM&logoColor=white) ![Yasb](https://img.shields.io/badge/Yasb-%23000.svg?style=for-the-badge&logo=yasb&logoColor=black)
-
 <!-- ![windows-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png) -->
-
-
-
 <div align="center">
 <img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d">
 </div>
