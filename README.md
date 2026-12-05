@@ -15,7 +15,7 @@ I care about clean architecture, developer experience and turning AI from a demo
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white) ![Phaser](https://img.shields.io/badge/Phaser-00B4CC?style=for-the-badge&logo=phaser&logoColor=white) ![GameMaker](https://img.shields.io/badge/GameMaker-000000?style=for-the-badge&logo=gamemaker&logoColor=white)
 
 
-## Dotfiles (WIP)
+## Dotfiles (WIP) <img align="right" src="./files/linux-tux.gif" alt="tux 3d" width="128" />
 
 ### [NixOs Hyprland](https://github.com/fabvarisco/my-dotfiles/tree/nixos/hyprland)
 
@@ -41,10 +41,6 @@ I care about clean architecture, developer experience and turning AI from a demo
 
 ![Windows Badge](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![GlazeWM](https://img.shields.io/badge/GlazeWM-%235277C3.svg?style=for-the-badge&logo=GlazeWM&logoColor=white) ![Yasb](https://img.shields.io/badge/Yasb-%23000.svg?style=for-the-badge&logo=yasb&logoColor=black)
 <!-- ![windows-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png) -->
-
-<p align="center">
-<img src="./files/linux-tux.gif" width="15%" height="15%"  alt="tux 3d" /> 
-</p>
 
 ## Profiles
 [![itch.io](https://img.shields.io/badge/itch.io-FF66A5?style=for-the-badge&logo=itch.io&logoColor=white)](https://fabvarisco.itch.io/) 
