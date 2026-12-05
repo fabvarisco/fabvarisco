@@ -17,7 +17,7 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 
 ## Dotfiles (WIP)
 
-### [Fedora Sway](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway)
+### [Fedora Sway](https://github.com/fabvarisco/my-dotfiles/tree/fedora/sway)
 ![Thinkpad Badge](https://img.shields.io/badge/Thinkpad-E2232A?style=for-the-badge&logo=thinkpad&logoColor=white) ![Fedora Badge](https://img.shields.io/badge/Fedora-5277C3?style=for-the-badge&logo=fedora&logoColor=white) ![Sway Badge](https://img.shields.io/badge/Sway-%2368751C.svg?style=for-the-badge&logo=sway&logoColor=white)
 
 ![fedora-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png)
@@ -25,7 +25,7 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 
 ***
 
-### [NixOs Hyprland](https://github.com/fabvarisco/my-dotfiles/blob/nixos/hyprland)
+### [NixOs Hyprland](https://github.com/fabvarisco/my-dotfiles/tree/nixos/hyprland)
 
 ![Beelink Badge](https://img.shields.io/badge/Beelink-5277C3?style=for-the-badge&logo=beelink&logoColor=white) ![NixOS](https://img.shields.io/badge/NIX%20OS-%235277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Hyprland Badge](https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black)
 
@@ -33,7 +33,7 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 
 ***
 
-### [Windows11 GlazeWM/Yasb](https://github.com/fabvarisco/my-dotfiles/blob/windows/windows/glazewm-yasb)
+### [Windows11 GlazeWM/Yasb](https://github.com/fabvarisco/my-dotfiles/tree/windows/windows/glazewm-yasb)
 
 ![Windows Badge](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![GlazeWM](https://img.shields.io/badge/GlazeWM-%235277C3.svg?style=for-the-badge&logo=GlazeWM&logoColor=white) ![Yasb](https://img.shields.io/badge/Yasb-%23000.svg?style=for-the-badge&logo=yasb&logoColor=black)
 
@@ -49,7 +49,7 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 [![itch.io](https://img.shields.io/badge/itch.io-FF66A5?style=for-the-badge&logo=itch.io&logoColor=white)](https://fabvarisco.itch.io/) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabvarisco/)
 
-[!codewars](https://www.codewars.com/users/fabvarisco/badges/micro)
+<!-- [!codewars](https://www.codewars.com/users/fabvarisco/badges/micro) -->
 
 
 <div align="right">
