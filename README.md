@@ -1,9 +1,9 @@
 <img align="right" src="./files/javascript-3d.gif" width="20%">
 <img align="right" src="https://userimg-assets.customeriomail.com/images/client-env-185343/01KS0DZJV06KQZYEEKKFXJE53S.gif?v=footer-logo-2"  width="10%" height="10%" alt="cursor-3d" />
 
-Experienced software developer with 10++ years of expertise in creating dynamic, high-performance web applications. Specialized in JavaScript frameworks, particularly NextJS and AlpineJS. Skilled in building responsive, user-friendly interfaces and optimizing web performance. Experienced in creating projects from scratch and building robust architectures as a Software Engineer. Also proficient in backend development. Focused on delivering solutions that are aligned with client expectations. 
+Senior Software Engineer with 10+ years building web applications end to end, now focused on AI agents and the systems around them. At SAP I build MCP servers, AI skills and subagents that let agents work with real APIs, tools and internal systems, backed by Python/Flask services and SAPUI5 front ends. Before that, I shipped LangChain-powered features to production and designed front-end architectures for enterprise platforms.
 
-
+I care about clean architecture, developer experience and turning AI from a demo into something teams actually rely on. Stack: TypeScript, Node.js, Python, React/Next.js. Outside work, I make games in Godot.
 
 ## Skills & Technologies
 
@@ -17,19 +17,20 @@ Experienced software developer with 10++ years of expertise in creating dynamic,
 
 ## Dotfiles (WIP)
 
-### [Fedora Sway](https://github.com/fabvarisco/my-dotfiles/tree/fedora/sway)
-![Thinkpad Badge](https://img.shields.io/badge/Thinkpad-E2232A?style=for-the-badge&logo=thinkpad&logoColor=white) ![Fedora Badge](https://img.shields.io/badge/Fedora-5277C3?style=for-the-badge&logo=fedora&logoColor=white) ![Sway Badge](https://img.shields.io/badge/Sway-%2368751C.svg?style=for-the-badge&logo=sway&logoColor=white)
-
-![fedora-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png)
-
-
-***
-
 ### [NixOs Hyprland](https://github.com/fabvarisco/my-dotfiles/tree/nixos/hyprland)
 
 ![Beelink Badge](https://img.shields.io/badge/Beelink-5277C3?style=for-the-badge&logo=beelink&logoColor=white) ![NixOS](https://img.shields.io/badge/NIX%20OS-%235277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Hyprland Badge](https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black)
 
 <!-- ![nixos-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png) -->
+
+
+***
+
+### [Fedora Sway](https://github.com/fabvarisco/my-dotfiles/tree/fedora/sway)
+![Thinkpad Badge](https://img.shields.io/badge/Thinkpad-E2232A?style=for-the-badge&logo=thinkpad&logoColor=white) ![Fedora Badge](https://img.shields.io/badge/Fedora-5277C3?style=for-the-badge&logo=fedora&logoColor=white) ![Sway Badge](https://img.shields.io/badge/Sway-%2368751C.svg?style=for-the-badge&logo=sway&logoColor=white)
+
+![fedora-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png)
+
 
 ***
 
