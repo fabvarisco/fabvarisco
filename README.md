@@ -1,7 +1,7 @@
 <img align="right" src="./files/javascript-3d.gif" width="20%">
 <img align="right" src="https://userimg-assets.customeriomail.com/images/client-env-185343/01KS0DZJV06KQZYEEKKFXJE53S.gif?v=footer-logo-2"  width="10%" height="10%" alt="cursor-3d" />
 
-Senior Software Engineer with 10+ years building web applications end to end, now focused on AI agents and the systems around them. At SAP I build MCP servers, AI skills and subagents that let agents work with real APIs, tools and internal systems, backed by Python/Flask services and SAPUI5 front ends. Before that, I shipped LangChain-powered features to production and designed front-end architectures for enterprise platforms.
+Senior Software Engineer with 10+ years building web applications end to end, now focused on AI agents and the systems around them. I build MCP servers, AI skills and subagents that let agents work with real APIs, tools and internal systems, backed by Python/Flask services and modern front ends. I've also shipped LangChain-powered features to production and designed front-end architectures for enterprise platforms.
 
 I care about clean architecture, developer experience and turning AI from a demo into something teams actually rely on. Stack: TypeScript, Node.js, Python, React/Next.js. Outside work, I make games in Godot.
 
