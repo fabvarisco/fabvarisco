@@ -19,6 +19,8 @@ I care about clean architecture, developer experience and turning AI from a demo
 
 ### [NixOs Hyprland](https://github.com/fabvarisco/my-dotfiles/tree/nixos/hyprland)
 
+![fedora-print](https://github.com/fabvarisco/my-dotfiles/blob/nixos/hyprland/printscreen/nixos-setup.png)
+
 ![Beelink Badge](https://img.shields.io/badge/Beelink-5277C3?style=for-the-badge&logo=beelink&logoColor=white) ![NixOS](https://img.shields.io/badge/NIX%20OS-%235277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Hyprland Badge](https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black)
 
 <!-- ![nixos-print](https://github.com/fabvarisco/my-dotfiles/blob/fedora/sway/printscreen/screenshot_20261204_233133-annotated.png) -->
